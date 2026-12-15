@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Revenue",
+  "description": "Interactive Sales & Revenue Analysis Dashboard supporting Excel, CSV, and database imports, KPI tracking, cross-filtering slicers, and automated business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
